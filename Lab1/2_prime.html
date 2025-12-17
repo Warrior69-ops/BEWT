@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime</title>
+</head>
+<body>
+    <script>
+        let count=0;
+        let a=parseInt(prompt("Enter a number :"));
+        for(let i=1;i<10;i++){
+            if(a%i==0){
+                count++;
+            }
+        }
+        if(count>2){
+            document.write("Not prime");
+        }
+        else{
+            document.write("prime");
+        }
+        
+    </script>
+</body>
+</html>

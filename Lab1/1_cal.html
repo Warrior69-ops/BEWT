@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=parseInt(prompt("Enter first number : "));
+        let b=parseInt(prompt("Enter second number : "));
+        let operation=prompt("Enter the operation you want to perform : add, subtract, multiply, divide");
+        if(operation=="add"){
+            document.write(a+b);
+        }
+        else if(operation=="subtract"){
+            document.write(a-b);
+        }
+        else if(operation=="multiply"){
+            document.write(a*b);
+        }
+        else if(operation=="divide"){
+            if(b==0){
+                prompt("Cannot divide by 0");
+            }
+            else{
+                document.write(a/b);
+            }
+        }
+        else{
+            document.write("not found");
+        }
+    </script>
+</body>
+</html>

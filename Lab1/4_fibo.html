@@ -1,0 +1,22 @@
+<script>
+    let temp;
+    let sum;
+    let a = 0;
+    let b = 1;
+    let n = parseInt(prompt("n : "));
+
+    if (n >= 1) {
+        document.write(a + " ");
+    }
+    if (n >= 2) {
+        document.write(b + " ");
+    }
+
+    for (let i = 1; i <= n - 2; i++) {
+        sum = a + b;
+        document.write(sum + " ");
+        temp = b;
+        b = sum;
+        a = temp;
+    }
+</script>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime</title>
+</head>
+<body>
+    <script>
+        let st=parseInt(prompt("Enter start number :"));
+        let end=parseInt(prompt("Enter last number :"));
+        for(let i=st;i<end;i++){
+            let flag=1;
+            for(let j=2;j<i;j++){
+                if(i%j==0){
+                    flag=0;
+                    break;
+                }
+            }
+            if(flag==1){
+                document.writeln(i);
+            }
+        }
+    </script>
+</body>
+</html>

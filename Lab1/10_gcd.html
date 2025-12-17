@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCD</title>
+</head>
+<body>
+    <script>
+
+        let num1=parseInt(prompt("Enter first number :"));
+        let num2=parseInt(prompt("Enter second number :"));
+
+        let sm = (num1 < num2) ? num1 : num2;
+        let gcd = 1;
+        
+        for (let i = 1; i <= sm; i++) {
+            if (num1 % i == 0 && num2 % i == 0) {
+                gcd = i;
+            }
+        }
+        document.write("GCD = " + gcd);
+    </script>
+</body>
